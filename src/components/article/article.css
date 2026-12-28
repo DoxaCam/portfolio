@@ -31,3 +31,19 @@
 .back-link:hover {
   background: rgba(255, 255, 255, 0.25);
 }
+
+/* OrbitControls sets touch-action: none, which blocks swiping past the canvas */
+.fractal-canvas,
+.fractal-canvas * {
+  touch-action: pan-y !important;
+}
+
+.canvas-hint {
+  position: absolute;
+  bottom: 24px;
+  width: 100%;
+  text-align: center;
+  font-size: 14px;
+  color: #aaa;
+  pointer-events: none;
+}

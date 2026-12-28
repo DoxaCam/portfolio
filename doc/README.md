@@ -14,7 +14,6 @@
 | | - add or remove socials below the bio card
 
 ---- FRACTAL PAGE ---- 
-| | - fix scrolling between the canvas and the artical 
 | | - Fix any typeos and math mistakes in the artical 
 | | - fix the letex rendering
 | | - added the summary section to artical its missing : (

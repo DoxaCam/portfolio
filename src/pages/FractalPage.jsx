@@ -46,7 +46,8 @@ function FractalPage() {
     }}>
 
       {/* TOP SECTION: The Canvas */}
-      <div style={{
+      {/* Plain scrolling moves the page; only Ctrl + scroll (or pinch) reaches OrbitControls to zoom */}
+      <div className="fractal-canvas" onWheelCapture={(e) => { if (!e.ctrlKey) e.stopPropagation(); }} style={{
         width: '100%',
         height: '100vh',
         position: 'relative',
@@ -70,6 +71,7 @@ function FractalPage() {
 
           <OrbitControls makeDefault />
         </Canvas>
+        <div className="canvas-hint">Drag to rotate · Ctrl + scroll or pinch to zoom</div>
       </div>
 
       {/* BOTTOM SECTION: The Article */}
