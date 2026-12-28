@@ -10,3 +10,24 @@
   overflow-x: auto;
   overflow-y: hidden;
 }
+
+.fractal-article a {
+  color: #14b8a6;
+  overflow-wrap: anywhere;
+}
+
+.back-link {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 1;
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  background: rgba(255, 255, 255, 0.25);
+}

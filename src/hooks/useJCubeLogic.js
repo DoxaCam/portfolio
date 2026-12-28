@@ -14,7 +14,8 @@ export const useJCubeLogic = (iteration) => {
 
       currentBoxes.forEach((parent) => {
         const a = sqrtTwoMinOne * parent.size;
-        const b = sqrtTwoMinOneSquared * parent.size;
+        // Puts each corner cube flush with the parent's corner
+        const cornerOffset = (parent.size - a) / 2;
         const xd = parent.pos.x;
         const yd = parent.pos.y;
         const zd = parent.pos.z;
@@ -26,9 +27,9 @@ export const useJCubeLogic = (iteration) => {
               if (Math.abs(ix) + Math.abs(iy) + Math.abs(iz) > 2) {
                 nextGen.push({
                   pos: new THREE.Vector3(
-                    xd + (ix * b * 1.7),
-                    yd + (iy * b * 1.7),
-                    zd + (iz * b * 1.7)
+                    xd + (ix * cornerOffset),
+                    yd + (iy * cornerOffset),
+                    zd + (iz * cornerOffset)
                   ),
                   size: a
                 });

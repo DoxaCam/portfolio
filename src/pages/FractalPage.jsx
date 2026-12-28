@@ -1,5 +1,6 @@
 
-import React, { useState, useEffect } from 'react';
+import React, { useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { Canvas } from '@react-three/fiber';
 import { OrbitControls } from '@react-three/drei';
 import { useControls } from 'leva';
@@ -51,6 +52,7 @@ function FractalPage() {
         position: 'relative',
         flexShrink: 0
       }}>
+        <Link to="/" className="back-link">← Back to home</Link>
         <Canvas camera={{ position: [160, 160, 160], fov: 60 }}>
           <color attach="background" args={['#050505']} />
           <ambientLight intensity={0.5} />
