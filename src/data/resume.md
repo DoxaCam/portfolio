@@ -5,7 +5,7 @@
 
 ## Work Experience
 
-### Assistant to the Stephen F. Austin Honor's College — 2022–2023
+### Assistant to the Stephen F. Austin Honors College — 2022–2023
 
 - Facilitated day-to-day operations of the college. This includes general tasks like restocking student resources, helping incomplete students to the program and taking walk-ins to the office.
 - Assisted with special projects and events, such as undergrad researcher symposium, promoting undergrad research within the university.
@@ -33,7 +33,7 @@
 
 - Currently enrolled in ABET accredited Major of Computer Science at SFA with a focus in Java development.
 - Current completed coursework includes: Data Structures, SWE, Discrete Structures, Cybersecurity Concepts, and System Architecture and Design.
-- Enrolled in the Honor's College which has given me the opportunity to work with various professors to complete honors projects.
+- Enrolled in the Honors College which has given me the opportunity to work with various professors to complete honors projects.
 - Participated in an undergrad research conference showing my research on 2-D & 3-D fractals with simulations.
 - Led multiple group projects, which include Android app development, website development and a Cybersecurity Project.
 

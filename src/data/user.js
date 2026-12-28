@@ -19,7 +19,7 @@ const INFO = {
   homepage: {
     title: "Hello! I'm Cameron",
     description:
-      "Im based in the Dallas, TX. I am junior dev who does a little of everything. I've do front end development with vite, react and bootstrap. I am currently a junior a Stephen F Austin Texas State University. I am current in the honors program where I get to build cool stuff like 3D fractal rederer in the browser and Nmap UI using python for security research. I am build and working on new things for the love of the game! Hope you enjoy!"
+      "I'm based in Dallas, TX. I am a junior dev who does a little of everything. I've done front end development with Vite, React and Bootstrap. I am currently a junior at Stephen F. Austin State University. I am currently in the honors program, where I get to build cool stuff like a 3D fractal renderer in the browser and an Nmap UI using Python for security research. I am building and working on new things for the love of the game! Hope you enjoy!"
   },
 
   about: {
@@ -38,7 +38,7 @@ const INFO = {
     {
       title: "Project 1",
       description:
-        "Three js project base on rederning 3D fractal on the web. This was a combined project where fractal would be host on the website with a aritcle going over fractal mathematics",
+        "Three.js project based on rendering 3D fractals on the web. This was a combined project where the fractals would be hosted on the website with an article going over fractal mathematics",
       logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/javascript/javascript.png",
       linkText: "View Project",
       link: "/fractal",
@@ -47,7 +47,7 @@ const INFO = {
     {
       title: "Nmap Viewer",
       description:
-        "Python applications based project using the QT python Library. Project is a UI for the CL network and CyberSecurity tool Nmap",
+        "Python application project using the Qt Python library. The project is a UI for the command-line network and cybersecurity tool Nmap",
       logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/python/python.png",
       linkText: "View Project",
       link: "/nmapViewer",
@@ -56,7 +56,7 @@ const INFO = {
     {
       title: "Android Example App",
       description:
-        "Using andriod's Jetpack Compose api to make a welcoming app. This is an Introduction to kotlin and gradle build system in the java Ecosystem",
+        "Using Android's Jetpack Compose API to make a welcoming app. This is an introduction to Kotlin and the Gradle build system in the Java ecosystem",
       logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/java/java.png",
       linkText: "View Project",
       link: "https://github.com",
