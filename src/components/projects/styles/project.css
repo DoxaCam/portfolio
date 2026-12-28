@@ -7,7 +7,10 @@
 	height: 100%;
 }
 
+/* Equal-height cards, with the link pinned to the bottom of each */
 .project a {
+	display: block;
+	height: 100%;
 	text-decoration: none;
 }
 
@@ -23,6 +26,10 @@
 }
 
 .project-container {
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	height: 100%;
 	padding: 30px;
 }
 
@@ -53,20 +60,15 @@
 	color: var(--secondary-color);
 	font-size: 12px;
 	padding-top: 20px;
+	margin-top: auto;
 }
 
 .project-link-icon {
-	padding-left: 5px;
 	font-size: 13px;
 }
 
 .project-link-text {
-	padding-left: 20px;
+	padding-left: 10px;
 	font-weight: 700;
 }
 
-@media (max-width: 600px) {
-	.project {
-		height: 300px;
-	}
-}

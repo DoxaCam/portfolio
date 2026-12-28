@@ -10,7 +10,6 @@
 | | - Update resume section 
 | | - Update projects like get that nmap viewer out of here and put some more zig stuff 
 | | - maybe create my own client / server thing for my contact section 
-| | - fix alignment on project cards
 | | - add or remove socials below the bio card
 
 ---- FRACTAL PAGE ---- 
